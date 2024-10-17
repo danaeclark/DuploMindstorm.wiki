@@ -1,5 +1,13 @@
 blah blah blah...
+### Date?
+We printed our first duplo block!
 
+(insert OG duplo block)
 
-10/17
+### Date?
+We started designing personalized duplo blocks
+
+### 10/17
+
+Printed original prototypes of all pieces
 
