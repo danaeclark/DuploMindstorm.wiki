@@ -5,7 +5,7 @@ Created by Sam Stage, Cody Radabaugh, Tommy Trinh, and Dana Clark.
 
 ## Report and Information
 
-### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Project-Proposal">Project Proposal</a>
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Project-Goal">Project Goal</a>
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Budget">Budget</a>
 
