@@ -1,1 +1,2 @@
-Duplo Mindstorm Fall 2024 Budget
+## Duplo Mindstorm Fall 2024 Budget
+
