@@ -11,6 +11,8 @@ Created by Sam Stage, Cody Radabaugh, Tommy Trinh, and Dana Clark.
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Project-Report">Project Report</a>
 
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Timeline">Timeline</a>
+
 ## Project Components
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Microcontroller">Microcontroller</a>
@@ -20,3 +22,7 @@ Created by Sam Stage, Cody Radabaugh, Tommy Trinh, and Dana Clark.
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/touch-sensor">Touch Sensor</a>
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Light-Sensor">Light Sensor</a>
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/IR-Receiver">IR Receiver</a>
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Additional-Prints">Additional Prints</a>
