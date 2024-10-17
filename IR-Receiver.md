@@ -1,0 +1,2 @@
+#### **10/17 - Update**
+IR receiver - We found this design for the IR receiver holder online and added a 1x2x3 female duplo block on the bottom of the holder to connect this piece to the top of the lid. A hole is left on the back side of it for the three pins to come out and connect wires on to it. 
