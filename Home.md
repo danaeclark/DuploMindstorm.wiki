@@ -1,3 +1,22 @@
 Welcome to the DuploMindstorm wiki!
 
 Created by Sam Stage, Cody Radabaugh, Tommy Trinh, and Dana Clark.
+
+
+## Report and Information
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Project-Proposal">Project Proposal</a>
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Budget">Budget</a>
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Project-Report">Project Report</a>
+
+## Project Components
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Microcontroller">Microcontroller</a>
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Servo-Driver-Shield">Servo/Driver/Shield</a>
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/touch-sensor">Touch Sensor</a>
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Light-Sensor">Light Sensor</a>
