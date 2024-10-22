@@ -7,9 +7,9 @@ Created by Sam Stage, Cody Radabaugh, Tommy Trinh, and Dana Clark.
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Project-Goal">Project Goal</a>
 
-### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Budget">Budget</a>
-
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Project-Report">Project Report</a>
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Budget">Budget</a>
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Timeline">Timeline</a>
 
