@@ -1,6 +1,6 @@
 Welcome to the DuploMindstorm wiki!
 
-Created by Sam Stage, Cody Radabaugh, Tommy Trinh, and Dana Clark.
+Created by Sam Stage, Cody Radabaugh, Dana Clark, and Tommy Trinh.
 
 
 ## Report and Information
