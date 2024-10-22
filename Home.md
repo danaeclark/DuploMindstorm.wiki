@@ -13,6 +13,9 @@ Created by Sam Stage, Cody Radabaugh, Tommy Trinh, and Dana Clark.
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Timeline">Timeline</a>
 
+
+### <a href="https://github.com/danaeclark/DuploMindstorm">Files</a>
+
 ## Project Components
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Microcontroller">Microcontroller</a>
