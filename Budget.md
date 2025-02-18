@@ -12,4 +12,4 @@
 | Item                  | Price  | Link |
 |-----------------------|--------|------|
 | 12 V Stepper Motors          | $ | [insert new link]() |
-| String | $=  | [insert new link]() |
+| String | $  | [insert new link]() |
