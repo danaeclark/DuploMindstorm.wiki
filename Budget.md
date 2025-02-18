@@ -11,5 +11,5 @@
 
 | Item                  | Price  | Link |
 |-----------------------|--------|------|
-| 12 V Stepper Motors          | $ | [insert new link]() |
-| String | $  | [insert new link]() |
+| Motors          | $ | [12V Stepper Motors](https://www.amazon.com/dp/B0BG4ZCFLQ?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) |
+| String | $  | [Masonry String](https://www.amazon.com/dp/B0BFCDFWVS?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) |
