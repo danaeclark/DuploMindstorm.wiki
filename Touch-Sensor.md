@@ -1,2 +1,0 @@
-#### **10/17 - Update:**
-We chose to create a 2X4 duplo with the height of two blocks for the touch sensor. This created enough room to house a touch sensor. There are multiple holes throughout the block for wires connecting back to the microcontroller. We decided to use a push button for the touch sensor. The current button requires a stronger force than we expect the robot to have when running into a wall. An additional piece that can attach to the top of the duplo block has a hinge with a piece of flat plastic that will press the button more aggressively.
