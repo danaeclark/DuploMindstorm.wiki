@@ -1,1 +1,2 @@
 ![Gantt Chart Spring 25](https://github.com/danaeclark/DuploMindstorm/blob/main/Images/Gantt%20Chart.png) <div style="width: 20%; height: 20%">
+<img src="https://github.com/danaeclark/DuploMindstorm/blob/main/Images/Gantt%20Chart.png" width="400" height="500">
