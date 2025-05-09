@@ -21,6 +21,4 @@ Created by Sam Stage, Cody Radabaugh, Dana Clark, and Tommy Trinh.
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Servo-Driver-Shield">Servo/Driver/Shield</a>
 
-### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/IR-Receiver">IR Receiver</a>
-
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Additional-Prints">Additional Prints</a>
