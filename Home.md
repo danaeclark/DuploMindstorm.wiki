@@ -2,8 +2,9 @@ Welcome to the DuploMindstorm wiki!
 
 Created by Sam Stage, Cody Radabaugh, Dana Clark, and Tommy Trinh.
 
-
 ## Report and Information
+
+### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Project-Goals">Project Goals</a>
 
 ### <a href="https://github.com/danaeclark/DuploMindstorm/wiki/Project-Report">Project Report</a>
 
